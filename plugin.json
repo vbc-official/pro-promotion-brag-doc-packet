@@ -1,0 +1,17 @@
+{
+  "name": "pro-promotion-brag-doc-packet",
+  "displayName": "Maintaining a Continuous Brag Document for Promotions and Raises (Duy trì Brag Document liên tục cho hồ sơ thăng tiến và tăng lương)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-promotion-brag-doc-packet",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Maintaining a Continuous Brag Document for Promotions and Raises | Duy trì Brag Document liên tục cho hồ sơ thăng tiến và tăng lương - Thiết lập hệ thống ghi chép thành tích liên tục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-promotion-brag-doc-packet (Duy trì Brag Document liên tục cho hồ sơ thăng tiến và tăng lương) to my current task",
+    "Validate inputs and checklist for pro-promotion-brag-doc-packet"
+  ]
+}
